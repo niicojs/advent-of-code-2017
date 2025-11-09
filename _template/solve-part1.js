@@ -15,10 +15,12 @@ import {
 consola.wrapAll();
 
 const day = getCurrentDay();
-consola.start('Starting day ' + day);
+const isReal = process.argv.length >= 2 && process.argv[2] === 'real';
+consola.start(`Starting day ${day} (real: ${isReal})`);
 const t = timer();
 
 const raw = getRawData().trim();
+const numbers = nums(getRawData());
 const [one, two] = getRawData()
   .trim()
   .split(/\r?\n\r?\n/);
