@@ -1,4 +1,4 @@
-# [advent-of-code-2024](https://adventofcode.com/2024)
+# [advent-of-code-2017](https://adventofcode.com/2017)
 
 | Day | Ok    |
 | --- | ----- |
@@ -20,7 +20,7 @@
 | 16  | ✅✅ |
 | 17  | ✅✅ |
 | 18  | ✅✅ |
-| 19  |  |
+| 19  | ✅✅ |
 | 20  |  |
 | 21  |  |
 | 22  |  |
