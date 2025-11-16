@@ -24,9 +24,9 @@
 | 20  | ✅✅ |
 | 21  | ✅✅ |
 | 22  | ✅✅ |
-| 23  |  |
-| 24  |  |
-| 25  |  |
+| 23  | ✅✅ |
+| 24  | ✅✅ |
+| 25  | ✅✅ |
 
 Useful tools
  - https://mathsolver.microsoft.com/
